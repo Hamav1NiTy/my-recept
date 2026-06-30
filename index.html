@@ -1,69 +1,140 @@
 <!DOCTYPE html>
 <html lang="ru">
- <head>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Рецепт пышных оладушек на молоке</title>
-  <style>
-    body {
-        background-color: #FFEAEF !important;
-        font-family: sans-serif;   
-        max-width: 600px;          
-        margin: 40px auto;         
-        padding: 0 20px;           
-        line-height: 1.6;
-    }
-    
-    .btn-link {
-        display: inline-block;
-        background-color: #E2953B; 
-        color: white !important;             
-        border: none;             
-        padding: 12px 24px;       
-        font-size: 16px;           
-        font-weight: bold;        
-        border-radius: 8px;       
-        cursor: pointer;          
-        margin-top: 20px;         
-        position: relative;
-        text-decoration: none; 
-        z-index: 10000;
-    }
-    h1 {
-        color: #E2953B;
-    }
-  </style>
- </head>
-   <body>
+    <style>
+        body {
+            background-color: #FFEAEF !important;
+            font-family: sans-serif;   
+            max-width: 600px;          
+            margin: 40px auto;         
+            padding: 0 20px;           
+            line-height: 1.6;
+        }
+        h1 {
+            color: #E2953B;
+        }
+        
+        
+        .btn-container {
+            text-align: center;
+            margin-top: 30px;
+        }
+        button#superBtn {
+            background-color: #E2953B; 
+            color: white;             
+            border: none;             
+            padding: 14px 28px;       
+            font-size: 18px;           
+            font-weight: bold;        
+            border-radius: 8px;       
+            cursor: pointer;          
+            transition: background-color 0.2s;
+        }
+        button#superBtn:hover {
+            background-color: #c77e2b;
+        }
+
+        
+        .video-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: black;
+            display: none;
+            z-index: 9999;
+        }
+        video#myVideo {
+            width: 100%;
+            height: 100%;
+            object-fit: contain; 
+        }
+
+        
+        .close-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: 2px solid white;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            font-size: 20px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10000;
+        }
+        .close-btn:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body>
+
     <h1>Рецепт оладушек на молоке</h1>
-     <p>Продукты</p>
- <ul>
- <li>Мука пшеничная - 250 г</li>
- <li>Молоко - 200 мл</li>
- <li>Масло растительное - 3 ст. ложки</li>
- <li>Яйцо - 2 шт</li>
- <li>Сахар - 2 ст. ложки</li>
- <li>Сода - 0,5 ч. ложки</li>
- <li>Лимонная кислота - 1/4 ч. ложки</li>
- <li>Соль - 0,5 ч. ложки</li>
- </ul>
-   <p>Пошаговое приготовление</p>
-  <ol>
-  <li>Подготовьте продукты по списку</li>
-  <li>В глубокую емкость просейте муку</li>
-  <li>Добавьте сахар, соль, лимонную кислоту и соду</li>
-  <li>Хорошо перемешайте ингредиенты</li>
-  <li>Затем вбейте яйцо</li>
-  <li>Взжейте миксером</li>
-  <li>Добавьте молоко</li>
-  <li>Продолжайте взбивать до однородной массы</li>
-  <li>Добавьте растительное масло. Взбивайте ещё примерно 2 минуты. Должно получиться довольно густое тесто</li>
-  <li>Разогрейте сковороду. Ложкой выкладывайте небольшие порции теста. Жарьте оладьи на минимальном огне примерно по 1-2 минуты с каждой стороны. Как только на поверхности появляются пузырьки, оладьи можно переворачивать</li>
-  <li>Следите, чтобы оладьи не подгорели - они пекутся довольно быстро</li>
-  <li>Пышные оладьи на молоке готовы.</li>
-  <li>Подавайте оладьи со сметаной, мёдом, сиропом или сгущёнкой.Приятного аппетита!</li>
-  </ol>
-  <a href="https://drive.google.com/file/d/1cD2mm5BQtJAS3fpPu7B8kI6WL82Ag2tN/view?usp=drive_link" class="btn-link">Готовка оладушек</a>
+    <p>Продукты</p>
+    <ul>
+        <li>Мука пшеничная - 250 г</li>
+        <li>Молоко - 200 мл</li>
+        <li>Масло растительное - 3 ст. ложки</li>
+        <li>Яйцо - 2 шт</li>
+        <li>Сахар - 2 ст. ложки</li>
+        <li>Сода - 0,5 ч. ложки</li>
+        <li>Лимонная кислота - 1/4 ч. ложки</li>
+        <li>Соль - 0,5 ч. ложки</li>
+    </ul>
+
+    <p>Пошаговое приготовление</p>
+    <ol>
+        <li>Подготовьте продукты по списку</li>
+        <li>В глубокую емкость просейте муку</li>
+        <li>Добавьте сахар, соль, лимонную кислоту и соду</li>
+        <li>Хорошо перемешайте ингредиенты</li>
+        <li>Затем вбейте яйцо</li>
+        <li>Взжейте миксером</li>
+        <li>Добавьте молоко</li>
+        <li>Продолжайте взбивать до однородной массы</li>
+        <li>Добавьте растительное масло. Взбивайте ещё примерно 2 минуты. Должно получиться довольно густое тесто</li>
+        <li>Разогрейте сковороду. Ложкой выкладывайте небольшие порции теста. Жарьте оладьи на минимальном огне примерно по 1-2 минуты с каждой стороны. Как только на поверхности появляются пузырьки, оладьи можно переворачивать</li>
+        <li>Следите, чтобы оладьи не подгорели - они пекутся довольно быстро</li>
+        <li>Пышные оладьи на молоке готовы.</li>
+        <li>Подавайте оладьи со сметаной, мёдом, сиропом или сгущёнкой. Приятного аппетита!</li>
+    </ol>
+
+    
+    <div class="btn-container">
+        <button id="superBtn" onclick="openVideo()">Готовка оладушек 🥞</button>
+    </div>
+
+    <div id="videoOverlay" class="video-overlay">
+        <button class="close-btn" onclick="closeVideo()">✕</button>
+        <video id="myVideo" preload="auto" playsinline onended="closeVideo()">
+            <source src="video.mp4" type="video/mp4">
+        </video>
+    </div>
+    <script>
+        var overlay = document.getElementById('videoOverlay');
+        var video = document.getElementById('myVideo');
+
+        function openVideo() {
+            overlay.style.display = 'block';
+            video.play();
+        }
+
+        function closeVideo() {
+            video.pause();
+            video.currentTime = 0; 
+            overlay.style.display = 'none';
+        }
+    </script>
 
 </body>
 </html>
