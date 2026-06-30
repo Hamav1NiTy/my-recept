@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+    <meta charset="UTF-8">
+    <title>Рецепт пышных оладушек на молоке</title>
+  <style>
+    body {
+        background-color: #FFEAEF !important;
+            font-family: sans-serif;   
+            max-width: 600px;          
+            margin: 40px auto;         
+            padding: 0 20px;           
+            line-height: 1.6;
+    }
+    button {
+            background-color: #E2953B; 
+            color: white;             
+            border: none;             
+            padding: 12px 24px;       
+            font-size: 16px;           
+            font-weight: bold;        
+            border-radius: 8px;       
+            cursor: pointer;          
+            margin-top: 20px;         
+            transition: all 0.3s ease;
+    }
+    h1 {
+        color: #E2953B;
+    }
+     video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: fixed;
+        top: 0;
+        left: 0;
+        display: none;
+        z-index: 9999;
+    }
+  </style>
+ </head>
+   <body>
+    <h1>Рецепт оладушек на молоке</h1>
+     <p>Продукты</p>
+ <ul>
+ <li>Мука пшеничная - 250 г</li>
+ <li>Молоко - 200 мл</li>
+ <li>Масло растительное - 3 ст. ложки</li>
+ <li>Яйцо - 2 шт</li>
+ <li>Сахар - 2 ст. ложки</li>
+ <li>Сода - 0,5 ч. ложки</li>
+ <li>Лимонная кислота - 1/4 ч. ложки</li>
+ <li>Соль - 0,5 ч. ложки</li>
+ </ul>
+   <p>Пошаговое приготовление</p>
+  <ol>
+  <li>Подготовьте продукты по списку</li>
+  <li>В глубокую емкость просейте муку</li>
+  <li>Добавьте сахар, соль, лимонную кислоту и соду</li>
+  <li>Хорошо перемешайте ингредиенты</li>
+  <li>Затем вбейте яйцо</li>
+  <li>Взбейте миксером</li>
+  <li>Добавьте молоко</li>
+  <li>Продолжайте взбивать до однородной массы</li>
+  <li>Добавьте растительное масло. Взбивайте ещё примерно 2 минуты. Должно получиться довольно густое тесто</li>
+  <li>Разогрейте сковороду. Ложкой выкладывайте небольшие порции теста. Жарьте оладьи на минимальном огне примерно по 1-2 минуты с каждой стороны. Как только на поверхности появляются пузырьки, оладьи можно переворачивать</li>
+  <li>Следите, чтобы оладьи не подгорели - они пекутся довольно быстро</li>
+  <li>Пышные оладьи на молоке готовы.</li>
+  <li>Подавайте оладьи со сметаной, мёдом, сиропом или сгущёнкой.Приятного аппетита!</li>
+     <button id="playBtn">Готовка оладушек</button>
+  <video id="myVideo" playsinline>
+      <source src="video.mp4" type="video/mp4">
+  </video>
+  <script>
+      const btn = document.getElementById('playBtn');
+      const video = document.getElementById('myVideo');
+
+      btn.addEventListener('click', () => {
+          video.style.display = 'block'; 
+          video.play();                  
+      });
+  </script>
+</body>
+</html>
+  
+  
