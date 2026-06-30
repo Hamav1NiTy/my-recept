@@ -58,7 +58,7 @@
   <ol>
   <li>Подготовьте продукты по списку</li>
   <li>В глубокую емкость просейте муку</li>
-  <li>Добавьте сахар, соль, лимонную кислоту and соду</li>
+  <li>Добавьте сахар, соль, лимонную кислоту и соду</li>
   <li>Хорошо перемешайте ингредиенты</li>
   <li>Затем вбейте яйцо</li>
   <li>Взжейте миксером</li>
@@ -71,12 +71,13 @@
   <li>Подавайте оладьи со сметаной, мёдом, сиропом или сгущёнкой.Приятного аппетита!</li>
   </ol>
 
-  <button id="playBtn" onclick="var v=document.getElementById('myVideo'); v.muted=false; v.style.display='block'; v.play();">Готовка оладушек</button>
+  <!-- Кнопка просто включает видео -->
+  <button id="playBtn" onclick="var v=document.getElementById('myVideo'); v.style.display='block'; v.play();">Готовка оладушек</button>
 
+  <!-- Чистый плеер БЕЗ muted и БЕЗ autoplay -->
   <video id="myVideo" preload="auto" playsinline>
       <source src="https://catbox.moe" type="video/mp4">
   </video>
 
 </body>
 </html>
-
